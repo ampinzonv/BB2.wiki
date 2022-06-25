@@ -8,7 +8,7 @@ A BB script should only have the following 4 ways to receive data for processing
 3. Input comes from the Internet via a micro-service or something similar.
 4. Input has to be downloaded or read from a URL.
 
-<font color='red'> **Any positional argument passed to a script is simply OMITTED** </font>. Meaning that all scripts have to have a "-something" option that
+💥 **Any positional argument passed to a script is simply OMITTED** 💥 . Meaning that all scripts have to have a "-something" option that
 is going to be handled via OPTARGS. This means the following:
 
 <pre>
