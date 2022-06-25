@@ -12,4 +12,15 @@ from an argument such as:
 BB_SCRIPT1 -i INPUT_FILE
 `
 
-Well, seems simple but I am having problems trying to figure out how to solve it.
+Well, seems simple but I am having problems trying to figure out how to solve it. I think it is necessary to fully understand some things before.
+
+## File descriptors in BASH
+A "file descriptor" is like a way of saying the "source" of information from where data can come or can go.
+When BASH starts, it opens three standard file descriptors (it is possible to open more though). These are:
+
+1. STDIN
+1. STDOUT
+1. STDERR
+
+
+
