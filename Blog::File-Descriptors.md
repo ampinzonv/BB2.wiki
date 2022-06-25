@@ -56,7 +56,25 @@ with the "|" (pipe) sign. So if I write:
 
 What I am doing is re-directing the output of COMMAND to STDIN which is the shell, so COMMAND2 will use the terminal as input.
 This is basically the characteristic of BASH I want to use so BB scripts can be used in pipelines!
-Finally after weeks of struggling a good soul in Stackoverflow gave me a solution to [my problem](https://stackoverflow.com/questions/72749953/stop-reading-from-stdout-if-stream-is-empty-in-bash)
+Finally after weeks of struggling a good soul in Stackoverflow gave me a solution to [my problem](https://stackoverflow.com/questions/72749953/stop-reading-from-stdout-if-stream-is-empty-in-bash).
+
+Basically this was the solution:
+`if [[ -t 0 ]]; then
+    echo "I am the help:  I just print what you say."
+else
+    stream=$(cat -- "$@")
+fi`
+
+Although pretty simple, there are some concepts needed to fully understand it. Let's see the first line:
+
+`if [[ -t 0 ]]`
+
+What we have here is a validation of something coming from STDIN.
+
+
+
+
+
 
 ## References
 * [All about redirections](https://catonmat.net/bash-one-liners-explained-part-three#:~:text=When%20bash%20starts%20it%20opens,them%20and%20read%20from%20them.)
