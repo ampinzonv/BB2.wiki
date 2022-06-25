@@ -44,6 +44,19 @@ In some (weird) cases one can redirect both STDOUT and STDERR to the same file:
 
 `COMMAND &> file`
 
+Sending STDOUT to hell:
+
+`COMMAND > /dev/null`
+
+### Redirecting STDIN
+As we saw one can re-direct STDIN or STDERR using the ">". Some times it is also handy to re-direct the STDIN, this is done 
+with the "|" (pipe) sign. So if I write:
+
+`COMMAND1 | COMMAND2`
+
+What I am doing is re-directing the output of COMMAND to STDIN which is the shell, so COMMAND2 will use the terminal as input.
+
+This is basically the characteristic of BASH I want to use to make that the BB scripts can be used in pipelines!
 
 ## References
 * [All about redirections](https://catonmat.net/bash-one-liners-explained-part-three#:~:text=When%20bash%20starts%20it%20opens,them%20and%20read%20from%20them.)
