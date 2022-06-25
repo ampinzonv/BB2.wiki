@@ -26,13 +26,23 @@ When BASH starts, it opens three standard file descriptors (it is possible to op
 So, usually this file descriptors point to a file, BUT when BASH is started all three file descriptors **point to the terminal**, that is key.
 
 This means that everything you write is read from terminal (STDIN) and both outputs (STDOUT and STDERR) go to the terminal too.
-This is why one redirects like this:
+This is why one redirects the output from the terminal to a file like this:
+
 `
 COMMAND > file
 `
+
 Which is the same as:
+
 `COMMAND 1> file`
 
+If the idea is to redirect the STDERR:
+
+`COMMAND 2> file`
+
+In some (weird) cases one can redirect both STDOUT and STDERR to the same file:
+
+`COMMAND &> file`
 
 
 ## References
