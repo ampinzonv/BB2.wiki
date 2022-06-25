@@ -1,1 +1,1 @@
-`Biobash Wiki Home`
+[BioBash Wiki Home](https://github.com/ampinzonv/biobash2/wiki)
