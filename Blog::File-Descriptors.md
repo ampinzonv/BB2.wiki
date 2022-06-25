@@ -62,13 +62,9 @@ Basically this was the solution:
 
 <pre>
 if [[ -t 0 ]]; then
-
     echo "I am the help:  I just print what you say."
-
 else
-
     stream=$(cat -- "$@")
-
 fi
 </pre>
 
