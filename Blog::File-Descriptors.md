@@ -59,11 +59,18 @@ This is basically the characteristic of BASH I want to use so BB scripts can be 
 Finally after weeks of struggling a good soul in Stackoverflow gave me a solution to [my problem](https://stackoverflow.com/questions/72749953/stop-reading-from-stdout-if-stream-is-empty-in-bash).
 
 Basically this was the solution:
-`if [[ -t 0 ]]; then
+
+`
+if [[ -t 0 ]]; then
+
     echo "I am the help:  I just print what you say."
+
 else
+
     stream=$(cat -- "$@")
-fi`
+
+fi
+`
 
 Although pretty simple, there are some concepts needed to fully understand it. Let's see the first line:
 
