@@ -5,6 +5,6 @@
 * Running BioBash
 
 
-### Docs for Developers
+### DOCS FOR DEVELOPERS
 
-### BB development blog
+### BB DEVELOPMENT BLOG
