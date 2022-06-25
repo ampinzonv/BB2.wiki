@@ -1,1 +1,1 @@
-This is a custom sidebar.
+`Biobash Wiki Home`
