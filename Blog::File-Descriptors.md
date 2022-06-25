@@ -15,6 +15,7 @@ BB_SCRIPT1 -i INPUT_FILE
 Well, seems simple but I am having problems trying to figure out how to solve it. I think it is necessary to fully understand some things before.
 
 ## File descriptors in BASH
+
 A "file descriptor" is like a way of saying the "source" of information from where data can come or can go.
 When BASH starts, it opens three standard file descriptors (it is possible to open more though). These are:
 
@@ -22,5 +23,11 @@ When BASH starts, it opens three standard file descriptors (it is possible to op
 1. STDOUT
 1. STDERR
 
+So, usually this file descriptors point to a file, BUT when BASH is started all three file descriptors **point to the terminal**, that is key.
+
+This means that everything you write is read from terminal (STDIN) and both outputs (STDOUT and STDERR) go to the terminal too.
 
 
+## Sources
+* [All about redirections](https://catonmat.net/bash-one-liners-explained-part-three#:~:text=When%20bash%20starts%20it%20opens,them%20and%20read%20from%20them.)
+* [BASH redirection fun](https://copyconstruct.medium.com/bash-redirection-fun-with-descriptors-e799ec5a3c16)
