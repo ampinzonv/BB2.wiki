@@ -61,18 +61,27 @@ Finally after weeks of struggling a good soul in Stackoverflow gave me a solutio
 Basically this was the solution:
 
 <pre>
-if [[ -t 0 ]]; then
-    echo "I am the help:  I just print what you say."
-else
-    stream=$(cat -- "$@")
-fi
+1 if [[ -t 0 ]]; then
+2    echo "I am the help:  I just print what you say."
+3 else
+4    stream=$(cat -- "$@")
+5 fi
 </pre>
 
 Although pretty simple, there are some concepts needed to fully understand it. Let's see the first line:
 
 `if [[ -t 0 ]]`
 
-What we have here is a validation of something coming from STDIN.
+What we have here is a validation of something coming from STDIN (the terminal itself). If nothing is coming from there ("0"),
+then it outputs the message in line 2.
+
+The fourth line:
+
+`stream=$(cat -- "$@")`
+
+Is supposed to capture wether what comes from STDIN or as argument.
+[According to Bash Hackers wiki](https://wiki.bash-hackers.org/commands/builtin/set), The "--" behavior is: "_If no arguments follow, the positional parameters are unset. With arguments, the positional parameters are set, even if the strings begin with a - (dash) like an option._"
+
 
 
 
