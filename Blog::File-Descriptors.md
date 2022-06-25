@@ -55,9 +55,9 @@ with the "|" (pipe) sign. So if I write:
 `COMMAND1 | COMMAND2`
 
 What I am doing is re-directing the output of COMMAND to STDIN which is the shell, so COMMAND2 will use the terminal as input.
-
-This is basically the characteristic of BASH I want to use to make that the BB scripts can be used in pipelines!
+This is basically the characteristic of BASH I want to use so BB scripts can be used in pipelines!
 
 ## References
 * [All about redirections](https://catonmat.net/bash-one-liners-explained-part-three#:~:text=When%20bash%20starts%20it%20opens,them%20and%20read%20from%20them.)
 * [BASH redirection fun](https://copyconstruct.medium.com/bash-redirection-fun-with-descriptors-e799ec5a3c16)
+* [Bash Hackers redirecion](https://wiki.bash-hackers.org/howto/redirection_tutorial)
