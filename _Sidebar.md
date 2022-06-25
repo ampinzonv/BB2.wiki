@@ -8,4 +8,4 @@
 ### DOCS FOR DEVELOPERS
 
 ### BB DEVELOPMENT BLOG
-[Blog home](https://github.com/ampinzonv/biobash2/wiki/blog_home)
+* [Blog home](https://github.com/ampinzonv/biobash2/wiki/blog_home)
