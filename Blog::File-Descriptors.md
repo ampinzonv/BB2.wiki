@@ -28,6 +28,6 @@ So, usually this file descriptors point to a file, BUT when BASH is started all 
 This means that everything you write is read from terminal (STDIN) and both outputs (STDOUT and STDERR) go to the terminal too.
 
 
-## Sources
+## References
 * [All about redirections](https://catonmat.net/bash-one-liners-explained-part-three#:~:text=When%20bash%20starts%20it%20opens,them%20and%20read%20from%20them.)
 * [BASH redirection fun](https://copyconstruct.medium.com/bash-redirection-fun-with-descriptors-e799ec5a3c16)
