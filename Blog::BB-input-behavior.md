@@ -6,9 +6,9 @@ A BB script should only have the following 4 ways to receive data for processing
 1. Input comes from STDIN (meaning the terminal, via a stream of data).
 2. Input comes from a local file via the "-i" option. ALWAYS.
 3. Input comes from the Internet via a micro-service or something similar.
-4. Input has to be downloaded or read from a URL.
+4. Input has to be downloaded or read from a ~~URL~~.
 
-<font color='red'> Any positional argument passed to a script is simply OMITTED </font>. Meaning that all scripts have to have a "-something" option that
+<font color='red'> **Any positional argument passed to a script is simply OMITTED** </font>. Meaning that all scripts have to have a "-something" option that
 is going to be handled via OPTARGS. This means the following:
 
 <pre>
