@@ -83,7 +83,7 @@ Is supposed to capture wether what comes from STDIN or as argument.
 [According to Bash Hackers wiki](https://wiki.bash-hackers.org/commands/builtin/set), The "--" behavior is: "_If no arguments follow, the positional parameters are unset. With arguments, the positional parameters are set, even if the strings begin with a - (dash) like an option._"
 
 From this point on, I think I am able to create a general function that evaluates where the input is coming from. Which leads me to rethink
-which should be the behavior of BB scripts in general in terms of its input.
+[which should be the behavior of BB scripts in general in terms of its input](https://github.com/ampinzonv/biobash2/wiki/Blog::BB-input-behavior).
 
 
 
