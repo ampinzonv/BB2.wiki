@@ -60,7 +60,7 @@ Finally after weeks of struggling a good soul in Stackoverflow gave me a solutio
 
 Basically this was the solution:
 
-`
+<pre>
 if [[ -t 0 ]]; then
 
     echo "I am the help:  I just print what you say."
@@ -70,7 +70,7 @@ else
     stream=$(cat -- "$@")
 
 fi
-`
+</pre>
 
 Although pretty simple, there are some concepts needed to fully understand it. Let's see the first line:
 
