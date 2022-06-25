@@ -9,3 +9,4 @@
 
 ### BB DEVELOPMENT BLOG
 * [Blog home](https://github.com/ampinzonv/biobash2/wiki/blog_home)
+* [File Descriptors and data streams](https://github.com/ampinzonv/biobash2/wiki/Blog::File-Descriptors)
