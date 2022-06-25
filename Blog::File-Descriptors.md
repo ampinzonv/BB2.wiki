@@ -48,7 +48,7 @@ Sending STDOUT to hell:
 
 `COMMAND > /dev/null`
 
-### Redirecting STDIN
+## Redirecting STDIN
 As we saw one can re-direct STDIN or STDERR using the ">". Some times it is also handy to re-direct the STDIN, this is done 
 with the "|" (pipe) sign. So if I write:
 
@@ -56,6 +56,7 @@ with the "|" (pipe) sign. So if I write:
 
 What I am doing is re-directing the output of COMMAND to STDIN which is the shell, so COMMAND2 will use the terminal as input.
 This is basically the characteristic of BASH I want to use so BB scripts can be used in pipelines!
+Finally after weeks of struggling a good soul in Stackoverflow gave me a solution to [my problem](https://stackoverflow.com/questions/72749953/stop-reading-from-stdout-if-stream-is-empty-in-bash)
 
 ## References
 * [All about redirections](https://catonmat.net/bash-one-liners-explained-part-three#:~:text=When%20bash%20starts%20it%20opens,them%20and%20read%20from%20them.)
