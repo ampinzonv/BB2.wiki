@@ -19,13 +19,20 @@ Well, seems simple but I am having problems trying to figure out how to solve it
 A "file descriptor" is like a way of saying the "source" of information from where data can come or can go.
 When BASH starts, it opens three standard file descriptors (it is possible to open more though). These are:
 
-1. STDIN
-1. STDOUT
-1. STDERR
+1. STDIN (0)
+1. STDOUT (1)
+1. STDERR (2)
 
 So, usually this file descriptors point to a file, BUT when BASH is started all three file descriptors **point to the terminal**, that is key.
 
 This means that everything you write is read from terminal (STDIN) and both outputs (STDOUT and STDERR) go to the terminal too.
+This is why one redirects like this:
+`
+COMMAND > file
+`
+Which is the same as:
+`COMMAND 1> file`
+
 
 
 ## References
