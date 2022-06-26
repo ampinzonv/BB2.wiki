@@ -16,6 +16,7 @@ cat FILE | BB_COMMAND (OK)
 BB_COMMAND -i FILE    (OK)
 BB_COMMAND FILE.      (wrong, will display help.)
 BB_COMAND -i URL/FILE. (OK)
+BB_COMMAND1 | BB_COMMAND2 (OK)
 </pre>
 
 The option 3 (data that comes from internet) is something that should be handled internally by the script.
