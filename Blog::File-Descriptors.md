@@ -56,7 +56,7 @@ with the "|" (pipe) sign. So if I write:
 
 What I am doing is re-directing the output of COMMAND to STDIN which is the shell, so COMMAND2 will use the terminal as input.
 This is basically the characteristic of BASH I want to use so BB scripts can be used in pipelines!
-Finally after weeks of struggling a good soul in Stackoverflow gave me a solution to [my problem](https://stackoverflow.com/questions/72749953/stop-reading-from-stdout-if-stream-is-empty-in-bash).
+Finally after weeks of struggling a good soul in Stackoverflow gave me a partial solution to [my problem](https://stackoverflow.com/questions/72749953/stop-reading-from-stdout-if-stream-is-empty-in-bash).
 
 Basically this was the solution:
 
@@ -68,9 +68,19 @@ Basically this was the solution:
 5 fi
 </pre>
 
-Although pretty simple, there are some concepts needed to fully understand it. Let's see the first line:
+Although pretty simple, there are some concepts needed to fully understand it.
+
+## Interactive shells
+An interactive shell is a shell which accepts data from the user, reads startup files on activation. For example a .bashrc file can be considered as an interactive shell. Most scripts does, those that don't are for example startup scripts and general scripts that run by their own without any need of input or feedback from the user.
+
+"_Non-interactive scripts can run in the background, but interactive ones hang, waiting for input that never comes_". There are several "workarounds" to make a shell behave as an interactive one without user intervention. For example using the "read" command inside the script: `read variable <file`. So it is a good idea to check if we are running an interactive shell before anything, although not sure if strictly necessary. 
+
+Now with that context, let's see the first line:
 
 `if [[ -t 0 ]]`
+
+Here we are using the "-t" _test operator_, his operator is used with a file descriptor **to test if STDIN or STDOUT in a given**
+**script is a terminal**. 
 
 What we have here is a validation of something coming from STDIN (the terminal itself). If nothing is coming from there ("0"),
 then it outputs the message in line 2.
@@ -95,3 +105,4 @@ From this point on, I think I am able to create a general function that evaluate
 * [All about redirections](https://catonmat.net/bash-one-liners-explained-part-three#:~:text=When%20bash%20starts%20it%20opens,them%20and%20read%20from%20them.)
 * [BASH redirection fun](https://copyconstruct.medium.com/bash-redirection-fun-with-descriptors-e799ec5a3c16)
 * [Bash Hackers redirecion](https://wiki.bash-hackers.org/howto/redirection_tutorial)
+* [Interactive and non-interactive shells](https://tldp.org/LDP/abs/html/intandnonint.html)
