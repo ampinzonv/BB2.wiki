@@ -75,12 +75,39 @@ An interactive shell is a shell which accepts data from the user, reads startup 
 
 "_Non-interactive scripts can run in the background, but interactive ones hang, waiting for input that never comes_". There are several "workarounds" to make a shell behave as an interactive one without user intervention. For example using the "read" command inside the script: `read variable <file`. So it is a good idea to check if we are running an interactive shell before anything, although not sure if strictly necessary. 
 
+This example clarifies things a little bit. The following code checks if STDIN is connected to the terminal (true).
+
+
+    if [ -t 0 ]; then
+    	echo "-t 0 == true"
+    else
+    	echo "-t 0 == false"	
+    fi
+
+ So these are the different results that come out from that example:
+
+    1)    [andres:~]$  ./myscript2.sh 
+           -t 0 == true
+    2)    [andres:~]$  ./myscript2.sh myfile.txt 
+          -t 0 == true
+    3)    [andres:~]$  cat myfile.txt | ./myscript2.sh 
+          -t 0 == false
+    4)    [andres:~]$  ./myscript2.sh < myfile.txt
+          -t 0 == false
+
+
+
+Commands 1 and 2 show that by default, even when using positional parameters, the terminal is the STDIN also (as if it were expecting 
+input from usr or something similar). Examples 3 and 4 show that it switches and now the STDIN is not the terminal but the STDOUT (in the case 3) and XXX in the case 4.
+
 Now with that context, let's see the first line:
 
 `if [[ -t 0 ]]`
 
 Here we are using the "-t" _test operator_, this operator is used with a file descriptor (0, for STDIN; 1, for STDOUT) **to test if STDIN or STDOUT in a given script is a terminal**. 
-So what we are validating here is if the terminal is STDIN at the moment.  Basically a terminal can be STDIN when we are using a "Pipe"
+So what we are validating here is validating where is the STDIN located. BY DEFAULT if nothing has changed and the STDIN has not been re-directed the STDIN is the terminal, which someone means that
+
+if the terminal is STDIN at the moment.  Basically a terminal can be STDIN when we are using a "Pipe"
 to send the STDOUT from a command as input to the script that is running in the terminal at this moment.
 So the "if" above will return 0 (true) if the STDIN is the terminal or 1 (false) if don't (note that the "0" from the return is a completely different entity from the "0"  of the file descriptor, just in case you are confused.)
 
