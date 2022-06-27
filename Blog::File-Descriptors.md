@@ -79,11 +79,10 @@ Now with that context, let's see the first line:
 
 `if [[ -t 0 ]]`
 
-Here we are using the "-t" _test operator_, his operator is used with a file descriptor **to test if STDIN or STDOUT in a given**
-**script is a terminal**. 
-
-What we have here is a validation of something coming from STDIN (the terminal itself). If nothing is coming from there ("0"),
-then it outputs the message in line 2.
+Here we are using the "-t" _test operator_, this operator is used with a file descriptor (0, for STDIN; 1, for STDOUT) **to test if STDIN or STDOUT in a given script is a terminal**. 
+So what we are validating here is if the terminal is STDIN at the moment.  Basically a terminal can be STDIN when we are using a "Pipe"
+to send the STDOUT from a command as input to the script that is running in the terminal at this moment.
+So the "if" above will return 0 (true) if the STDIN is the terminal or 1 (false) if don't (note that the "0" from the return is a completely different entity from the "0"  of the file descriptor, just in case you are confused.)
 
 The fourth line:
 
