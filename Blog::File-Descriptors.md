@@ -61,7 +61,7 @@ Finally after weeks of struggling a good soul in Stackoverflow gave me a partial
 Basically this was the solution:
 
 <pre>
-1 if [[ -t 0 ]]; then
+1 if [[ $# -eq 0 && -t 0 ]]; then
 2    echo "I am the help:  I just print what you say."
 3 else
 4    stream=$(cat -- "$@")
@@ -100,23 +100,63 @@ This example clarifies things a little bit. The following code checks if STDIN i
 Commands 1 and 2 show that by default, even when using positional parameters, the terminal is the STDIN also (as if it were expecting 
 input from usr or something similar). Examples 3 and 4 show that it switches and now the STDIN is not the terminal but the STDOUT.
 
-Now with that context, let's see the first line:
+With this in mind, the following piece of code makes perfect sense. We are going to echo a message because none input has been
+send to the script, wether as positional parameter or from the terminal itself.
 
-`if [[ -t 0 ]]`
+<pre>
+if [[ $# -eq 0 && -t 0 ]]; then
+    echo "No stream or positional argument"
+    exit 1
+fi
+</pre>
+At this point we know that nothing is coming from the terminal. But...
 
-Here we are using the "-t" _test operator_, this operator is used with a file descriptor (0, for STDIN; 1, for STDOUT) **to test if STDIN or STDOUT in a given script is a terminal**. 
-So what we are validating here is validating where is the STDIN located. BY DEFAULT if nothing has changed and the STDIN has not been re-directed the STDIN is the terminal, which someone means that
+### What if something comes from the terminal?
+In the cases where in fact there is something coming, wether via `COMMAND ARGUMENT` or `COMMAND1 | COMMAND2`. First it is necessary
+to check wether the input is coming from an argument or from a pipe.
 
-if the terminal is STDIN at the moment.  Basically a terminal can be STDIN when we are using a "Pipe"
-to send the STDOUT from a command as input to the script that is running in the terminal at this moment.
-So the "if" above will return 0 (true) if the STDIN is the terminal or 1 (false) if don't (note that the "0" from the return is a completely different entity from the "0"  of the file descriptor, just in case you are confused.)
+The following piece of code captures the inputed data into the "data" variable, wether it comes from a positional argument or a
+stream of data in a pipe.
 
-The fourth line:
+<pre>
+#!/usr/local/bin/bash
+if [[ $# -eq 0 && -t 0 ]]; then
 
-`stream=$(cat -- "$@")`
+        echo "-t 0 == true"
 
-Is supposed to capture wether what comes from STDIN or as argument.
+else
+        echo "-t 0 == false"
+        data=$(cat -- "$@")
+        echo $data
+
+fi
+</pre>
+
+This is the output:
+
+<pre>
+[andres:~]$  ./stream a.fasta
+-t 0 == false
+>28103_S1_L001 MN908947.3 NNNAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT
+[andres:~]$  cat a.fasta | ./stream 
+-t 0 == false
+>28103_S1_L001 MN908947.3 NNNAAAGGTTTATACCTTCCCAGGTAACAAACCAACCAACTTTCGATCTCTTGTAGATCT
+[andres:~]$ </pre>
+
+The "data" variable is supposed to capture wether what comes from STDIN or as argument.
 [According to Bash Hackers wiki](https://wiki.bash-hackers.org/commands/builtin/set), The "--" behavior is: "_If no arguments follow, the positional parameters are unset. With arguments, the positional parameters are set, even if the strings begin with a - (dash) like an option._"
+
+The @ sign is a special parameter used by BASH to capture all the positional parameters sent to the script. When doubled quoted it takes each of those parameters and display them as separate strings, otherwise all parameters will come packed in one string separated by a Field Separator (such as space).
+As we can see in both cases (positional parameters or stream) it captures the content (although no formatted, sequences above are FASTA sequences and we are missing
+the line breaks).
+
+## A Major decision here
+At this point I have to make a major decision. Should I use the data as it comes in the variable (formatted first?) or should I write
+ the contents of $data" into a file?
+
+In the context of bioinformatics I think the most common task is to work over files not streams of data, in that sense it makes sense to write data to a file. But what happens in those cases where the script expects a stream of data or those cases where one captures a file and then "cat it" to work over the data? As I see it the changes can be 50/50? More over, if I want to create a general function so all scripts
+can deal with this issue I think is better to create one function that evaluates the input and returns a path to a file. In the case it comes from an argument the user provided path, otherwise if comes from stream a recently created tmp file.
+
 
 From this point on, I think I am able to create a general function that evaluates where the input is coming from. Which leads me to rethink
 [which should be the behavior of BB scripts in general in terms of its input](https://github.com/ampinzonv/biobash2/wiki/Blog::BB-input-behavior).
