@@ -146,7 +146,7 @@ This is the output:
 The "data" variable is supposed to capture wether what comes from STDIN or as argument.
 [According to Bash Hackers wiki](https://wiki.bash-hackers.org/commands/builtin/set), The "--" behavior is: "_If no arguments follow, the positional parameters are unset. With arguments, the positional parameters are set, even if the strings begin with a - (dash) like an option._"
 
-The @ sign is a special parameter used by BASH to capture all the positional parameters sent to the script. When doubled quoted it takes each of those parameters and display them as separate strings, otherwise all parameters will come packed in one string separated by a Field Separator (such as space).
+The @ sign is a [special parameter](https://wiki.bash-hackers.org/syntax/shellvars#special_parameters_and_shell_variables) used by BASH to capture all the positional parameters sent to the script. When doubled quoted it takes each of those parameters and display them as separate strings, otherwise all parameters will come packed in one string separated by a Field Separator (such as space).
 As we can see in both cases (positional parameters or stream) it captures the content (although no formatted, sequences above are FASTA sequences and we are missing
 the line breaks).
 
