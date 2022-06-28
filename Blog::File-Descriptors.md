@@ -98,7 +98,7 @@ This example clarifies things a little bit. The following code checks if STDIN i
 
 
 Commands 1 and 2 show that by default, even when using positional parameters, the terminal is the STDIN also (as if it were expecting 
-input from usr or something similar). Examples 3 and 4 show that it switches and now the STDIN is not the terminal but the STDOUT (in the case 3) and XXX in the case 4.
+input from usr or something similar). Examples 3 and 4 show that it switches and now the STDIN is not the terminal but the STDOUT.
 
 Now with that context, let's see the first line:
 
