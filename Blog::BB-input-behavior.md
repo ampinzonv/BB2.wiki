@@ -26,3 +26,16 @@ that some executables used by BB will have this as a native option.
 
 ### A final thought
 Just for the record, if something comes from a stream of data (case 1, STDIN) should we re-direct this stream to a local file or keep it in memory? What happens if the stream comes from a "cat" command of a huge FASTQ, BAM or SAM file?  We'll see...
+
+Re-thinking the issue, I think that this should be the process. Each script has to:
+
+0. Check if anything comes wether as positional parameter or data stream (is_input_coming). If not exit.
+1. If yes, check if parameters has been passed (OPTARGS).
+2. If parameter has been passed , check if "-i" is present, if not set check for data stream (stream2file).
+
+This is what stream2file should perform:
+
+1. Capture data stream.
+2. Create a tmp file.
+3. Write data stream to file.
+4. Return true on success and path to file. false otherwise.
