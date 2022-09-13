@@ -109,6 +109,7 @@ if [[ $# -eq 0 && -t 0 ]]; then
     exit 1
 fi
 </pre>
+("$#", checks for the number of arguments that come with the command) 
 At this point we know that nothing is coming from the terminal. But...
 
 ### What if something comes from the terminal?
