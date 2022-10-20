@@ -11,3 +11,11 @@ The scripts shows the help correctly.
 
 In this case the script behaves as expected, since it outputs the error: Unknown parameter Option.
 
+
+## Script is called with the "-i" argument plus a missing file:
+
+`script -i missing_file.fasta`
+
+In this case the script also behaves as expected since it displays the following error:
+
+Unable to find file: missing_file.fasta
