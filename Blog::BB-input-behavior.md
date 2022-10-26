@@ -19,3 +19,9 @@ In this case the script behaves as expected, since it outputs the error: Unknown
 In this case the script also behaves as expected since it displays the following error:
 
 Unable to find file: missing_file.fasta
+
+
+## Script is called with a "random" argument:
+`script file.fasta`
+
+In this case the scripts outputs: "Unable to find file: .", which is weird, because it should behave as if it were called without any argument. 
