@@ -56,7 +56,7 @@ with the "|" (pipe) sign. So if I write:
 
 What I am doing is re-directing the output of COMMAND to STDIN which is the shell, so COMMAND2 will use the terminal as input.
 This is basically the characteristic of BASH I want to use so BB scripts can be used in pipelines!
-Finally after weeks of struggling a good soul in Stackoverflow gave me a partial solution to [my problem](https://stackoverflow.com/questions/72749953/stop-reading-from-stdout-if-stream-is-empty-in-bash).
+Finally after weeks of struggling [a good soul in Stackoverflow gave me a partial solution to my problem](https://stackoverflow.com/questions/72749953/stop-reading-from-stdout-if-stream-is-empty-in-bash).
 
 Basically this was the solution:
 
