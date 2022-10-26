@@ -49,7 +49,7 @@ Sending STDOUT to hell:
 `COMMAND > /dev/null`
 
 ## Redirecting STDIN
-As we saw one can re-direct STDIN or STDERR using the ">". Some times it is also handy to re-direct the STDIN, this is done 
+As we saw one can re-direct STDOUT or STDERR using the ">". Some times it is also handy to re-direct the STDIN, this is done 
 with the "|" (pipe) sign. So if I write:
 
 `COMMAND1 | COMMAND2`
