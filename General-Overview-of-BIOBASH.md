@@ -6,5 +6,5 @@ Since working with lists of items is a common bioinformatics-related task, this 
 
 * bb_get_nr_list
 * bb_get_freq_from_list
-* bb_get_subset_from_list
+* bb_extract_subset_from_list
 * bb_remove_subset_from_list
