@@ -8,3 +8,12 @@ Since working with lists of items is a common bioinformatics-related task, this 
 * bb_get_freq_from_list
 * bb_extract_subset_from_list
 * bb_remove_subset_from_list
+
+# Alignment
+
+* bb_run_pairwise_alignment
+* bb_run_multiple_alignment
+* bb_run_blast_on_the_fly
+* bb_find_common_regions
+* bb_run_denovo_assembly
+* bb_run_reference_assembly
