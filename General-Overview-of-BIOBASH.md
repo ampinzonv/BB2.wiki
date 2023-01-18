@@ -23,3 +23,7 @@ This module can be used to obtain general information of sequence alignments, FA
 * bb_find_common_regions
 * bb_run_denovo_assembly
 * bb_run_reference_assembly
+
+# Operate over
+This is a kind of "miscelaneous" category that performs several **operations over** data and files. These are the scripts that make part of this category:
+
