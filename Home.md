@@ -1,4 +1,4 @@
-![](web/biobash_logo.png) 
+![](https://github.com/ampinzonv/BB2/blob/main/web/biobash_logo.png?raw=true) 
 
 # Official repository of the BioBash (BB) project.
 
