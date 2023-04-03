@@ -13,11 +13,11 @@ In this case there is a input, but the `-i/--input` flag makes not sense. So, al
 The solution is to use the `io::is_pipe` function from the bb_utility library to evaluate if we are receiving a file or a data stream from a pipe and act accordingly.  
 This has to be done just right after the common:  `process_optargs "$@" || exit 1` line in BioBASH functions and scripts used to capture passed arguments. If it is pipe we can get rid of the (also common) piece of code:
 
-
-`    if   is_in '-i'      "${!OPTIONS[@]}"; then file="${OPTIONS[-i]}"`
-    `elif is_in '--input' "${!OPTIONS[@]}"; then file="${OPTIONS[--input]}"`
-    `else`
-        `feedback::sayfrom "$COMMAND_NAME: Input file required." "error"`
-        `echo ""`
-        `exit  1`
-    `fi`
+```
+if   is_in '-i'      "${!OPTIONS[@]}"; then file="${OPTIONS[-i]}"
+elif is_in '--input' "${!OPTIONS[@]}"; then file="${OPTIONS[--input]}"
+    else
+        feedback::sayfrom "$COMMAND_NAME: Input file required." "error"
+        exit  1
+fi
+```
