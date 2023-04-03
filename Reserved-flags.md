@@ -1,5 +1,23 @@
 In order to keep consistency through all BioBASH functions and calls, the following flags are "reserved" and shall not be used in other context or with other meaning. So ALWAYS the following flags, will describe the same in all scripts:
 
-* **-i/--input**: The main input to run the script or call a function. This can be a path to a file or a directory.
-* **-o/--output**: By default BioBASH output is STDOUT. But this flag will always be used in case a output has to be set (as in the case of multiple_fasta_to_single function) or in the case the user desires to re direct STDOUT to a file (which could also be achieved using ">").
-* **-j/--jobs**: Used to describe the number of CPU cores to use.
+* `-i/--input`: The main input to run the script or call a function. This can be a path to a file or a directory.
+* `-o/--output`: By default BioBASH output is STDOUT. But this flag will always be used in case a output has to be set (as in the case of multiple_fasta_to_single function) or in the case the user desires to re direct STDOUT to a file (which could also be achieved using ">").
+* `-j/--jobs`: Used to describe the number of CPU cores to use.
+
+## What happens when using a pipe?
+Since BioBASH is very strict on defining the `-i/--input` on any script, it is fair to ask what happens if the input comes from the STDIN and not from a file. a typical could be:
+
+`cat sequence.fastq | fastq_to_fasta`
+
+In this case there is a input, but the `-i/--input` flag makes not sense. So, all scripts/functions in BioBASH shall be prepared to handle this. 
+The solution is to use the `io::is_pipe` function from the bb_utility library to evaluate if we are receiving a file or a data stream from a pipe and act accordingly.  
+This has to be done just right after the common:  `process_optargs "$@" || exit 1` line in BioBASH functions and scripts used to capture passed arguments. If it is pipe we can get rid of the (also common) piece of code:
+
+
+`    if   is_in '-i'      "${!OPTIONS[@]}"; then file="${OPTIONS[-i]}"`
+    `elif is_in '--input' "${!OPTIONS[@]}"; then file="${OPTIONS[--input]}"`
+    `else`
+        `feedback::sayfrom "$COMMAND_NAME: Input file required." "error"`
+        `echo ""`
+        `exit  1`
+    `fi`
