@@ -41,7 +41,8 @@ if [ $pipe -eq 1 ]; then
         exit  1
     fi
 else
-  # Data stream has to be captured
+  # Data stream has to be captured. Note taht the $file variabe in this case holds a data stream and
+  # not afile. We keep the same name for further consistency in the script.
 
   file=$(io::get_data_stream)
 
