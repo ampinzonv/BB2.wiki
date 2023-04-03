@@ -2,7 +2,8 @@ In order to keep consistency through all BioBASH functions and calls, the follow
 
 * `-i/--input`: The main input to run the script or call a function. This can be a path to a file or a directory.
 * `-o/--output`: By default BioBASH output is STDOUT. But this flag will always be used in case a output has to be set (as in the case of multiple_fasta_to_single function) or in the case the user desires to re direct STDOUT to a file (which could also be achieved using ">").
-* `-j/--jobs`: Used to describe the number of CPU cores to use. By default BioBASH uses 1 core, one attempt was to use a fraction of total cores in the system, nevertheless this approach was dismissed, since in huge infrastructures this could cause more harm than benefit, because we could be trying to split a small process in several processes and make things slower (this has not been tested throughly. Needs to be done). 
+* `-j/--jobs`: Used to describe the number of CPU cores to use. By default BioBASH uses 1 core, one attempt was to use a fraction of total cores in the system (something like: `1/3(total number of cores)`, nevertheless this approach was dismissed, since in huge infrastructures this could cause more harm than benefit, because we could be trying to split a small process in several processes and make things slower (this has not been tested throughly. Needs to be done). 
+
 So **the advice is always adjust this setting according to your real needs**.
 
 
