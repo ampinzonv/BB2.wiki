@@ -11,13 +11,40 @@ Since BioBASH is very strict on defining the `-i/--input` on any script, it is f
 
 In this case there is a input, but the `-i/--input` flag makes not sense. So, all scripts/functions in BioBASH shall be prepared to handle this. 
 The solution is to use the `io::is_pipe` function from the bb_utility library to evaluate if we are receiving a file or a data stream from a pipe and act accordingly.  
-This has to be done just right after the common:  `process_optargs "$@" || exit 1` line in BioBASH functions and scripts used to capture passed arguments. If it is pipe we can get rid of the (also common) piece of code:
+This has to be done just right after the common:  `process_optargs "$@" || exit 1` line in BioBASH functions and scripts used to capture passed arguments. If it is pipe we can handle the (also common) piece of code:
 
-```
+``` bash
 if   is_in '-i'      "${!OPTIONS[@]}"; then file="${OPTIONS[-i]}"
 elif is_in '--input' "${!OPTIONS[@]}"; then file="${OPTIONS[--input]}"
     else
         feedback::sayfrom "$COMMAND_NAME: Input file required." "error"
         exit  1
 fi
+```
+
+This could be a possible way of handling the situation:
+
+``` bash
+
+process_optargs "$@" || exit 1
+
+pipe=$(io::is_pipe)
+
+# io::is_pipe returns 0 if it is a pipe and 1 if it is not, meaning that we will
+# require a file for further processing.
+if [ $pipe -eq 1 ]; then
+
+    if   is_in '-i'      "${!OPTIONS[@]}"; then file="${OPTIONS[-i]}"
+    elif is_in '--input' "${!OPTIONS[@]}"; then file="${OPTIONS[--input]}"
+    else
+        feedback::sayfrom "$COMMAND_NAME: Input file required." "error"
+        exit  1
+    fi
+else
+  # Data stream has to be captured
+
+  file=$(io::get_data_stream)
+
+fi
+
 ```
