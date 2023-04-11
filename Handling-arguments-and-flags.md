@@ -63,7 +63,7 @@ Thus a BioBASH script will look like this:
 source $BIOBASH_LIB/process_optargs.sh;
 
 
-local -A OPTIONS=()
+    local -A OPTIONS=()
     local -a ARGS=()
     local -a VALID_FLAG_OPTIONS=( -h/--header -s/--sequence -d/--id )
     local -a VALID_KEYVAL_OPTIONS=( -i/--input )
