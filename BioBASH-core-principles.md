@@ -9,8 +9,8 @@ So this is perhaps one of the most important core principle of BioBASH developme
 
 **All external tools and software used by BioBASH must come pre-packaged with the BioBASH installation itself** and not extra requirement has to be asked to final user. This principle led us to avoid the use of EMBOSS as part of BioBASH although we really, really ...really wanted to. In that regard, we had to take advantage of other tools (such as Seqkit) to achieve some of the functionality provided by EMBOSS.
 
-### Just "core" BASH tools required
-Nevertheless a "zero" dependency policy is sometimes hard to achieve, and that is why BioBASH have some pre-requisites that one expect are already fulfilled by any [POSIX compliant OS](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems) that provides a BASH binary plus (at least) the following:
+### Just "core" UNIX tools required
+Nevertheless a "zero" dependency policy is sometimes hard to achieve, and that is why BioBASH have some pre-requisites that one expect are already fulfilled by any [POSIX compliant OS](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems) that provides a ( very important) BASH binary, plus (at least) the following:
 
 * [GNU coreutils](https://www.gnu.org/software/coreutils/).
 * [Grep](https://www.gnu.org/software/grep/)
