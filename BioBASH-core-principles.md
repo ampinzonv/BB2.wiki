@@ -22,8 +22,8 @@ Nevertheless a "zero" dependency policy is sometimes hard to achieve, and that i
 In general all utilities defined by [The Single UNIX Specification](https://en.wikipedia.org/wiki/Single_UNIX_Specification), specifically the [XCU part](https://pubs.opengroup.org/onlinepubs/009695399/utilities/contents.html).
 
 ## Naming
-IS there anything more obscure that a function/script called: "seq" or "convert" or "fuzz"?
-The computational biology world of software is full of those examples.  Any script/function on BioBASH has a meaningful naming, not matter how long the name is once it describes what the function/script does. That is why in BioBASH the naming is so important and usually long, we will always prefer names like: `get_info_from_fasta_sequence` than `get_info` or `extract_subset_from_list` than `get_list`. 
+Is there anything more obscure that a function/script called: "seq" or "convert" or "fuzz"?
+The computational biology world of software is full of those examples.  BioBASH avoids that situation assuring that any script/function  has a meaningful naming, not matter how long the name is, once it fully describes what the function/script does. That is why in BioBASH the naming is so important and usually long, we will always prefer names like: `get_info_from_fasta_sequence` than `get_info` or `extract_subset_from_list` than `get_list`. Moreover we encourage developers to use more meaningful verbs apart from "get", like "substract", "extract" or "display".
 
 ## Linux/OSX enabled
 All BioBASH functions/scripts (should)work on any standard [POSIX compliant OS](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems). So in this regard BioBASH is always tested on (Ubuntu) Linux and (Monterrey) OSX. We are aware that these two OSes do not represent the huge UNIX-like diversity of OSes, but in a small team like ours this is the best we can do for now. 
