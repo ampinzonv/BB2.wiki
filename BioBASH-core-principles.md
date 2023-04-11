@@ -5,7 +5,7 @@ If a script is able to process a single FASTA file it  also is able to process a
 defining so. In other words, a user should be able to input/stream a multiple or single fasta file and obtain results accordingly.
 
 ##  Receive data from STDIN
-All functions/scripts in BioBASH support data entry from a file or STDIn (as in Unix Pipes), this will allow any function/script
+All functions/scripts in BioBASH support data entry from a file or STDIN (as in Unix Pipes), this will allow any function/script
 to be used in isolation or as part of a pipe.
 
 ##  Output to STDOUT or a File
