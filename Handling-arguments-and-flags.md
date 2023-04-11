@@ -55,4 +55,41 @@ source /path/to/warning
 source /path/to/is_in
 ```
 
-The implementation of BioBASH is different in that these four scripts were put in just one script: **process_optargs** so that is the only file that needs to be included in a script/function.
+The implementation of BioBASH is different in that these four scripts were put in just one script: **process_optargs** so that is the only file that needs to be included in a script/function. 
+
+Thus a BioBASH script will look like this:
+
+``` bash
+source $BIOBASH_LIB/process_optargs.sh;
+
+
+local -A OPTIONS=()
+    local -a ARGS=()
+    local -a VALID_FLAG_OPTIONS=( -h/--header -s/--sequence -d/--id )
+    local -a VALID_KEYVAL_OPTIONS=( -i/--input )
+    local COMMAND_NAME="BBSeq::get_fasta_components"
+
+    # Perform the processing to populate the OPTIONS and ARGS arrays.
+    process_optargs "$@" || exit 1
+
+    #----------------------------------------------------------------
+    # WE NEED A FILE/STREAM TO CONTINUE
+    #----------------------------------------------------------------
+    pipe=$(io::is_pipe)
+
+    # "1" means __IT IS NOT__ a pipe.
+    if [ "${pipe}" -eq 1 ]; then
+
+        if   is_in '-i'      "${!OPTIONS[@]}"; then file="${OPTIONS[-i]}"
+        elif is_in '--input' "${!OPTIONS[@]}"; then file="${OPTIONS[--input]}"
+        else
+            feedback::sayfrom "BBSeq::get_fasta_components: Input file required." "error"
+            echo
+            exit  1
+        fi
+    else
+        #$pipe == 0
+        file=$(io::get_data_stream)
+        
+    fi
+```
