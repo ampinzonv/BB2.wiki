@@ -8,9 +8,7 @@ This project is aimed to develop a Bioinformatics library for common tasks in th
 ## Why BioBash?
 Basically [this library has been around for several years in our laboratory](https://github.com/gibbslab/biobash), as a bunch of routines programmed for common bioinformatics tasks such as dealing with FASTA headers and FQ files, as well as with manipulation of lists of genes etc.
 
-After years of using this first version of BioBash it was clear that it was really, really useful for our common tasks but at the same time it was lacking on features and scope. Moreover, it was based on pure BASH programming language and I found myself re-inventing the wheel ...in BASH!
-
-So, since there are hundreds of useful and optimized bioinformatics tools, why create something like BioBash?  at least to good answers for that: 
+After years of using this first version of BioBash it was clear that it was really, really useful for our common tasks but at the same time it was lacking on features and scope. Moreover, it was based on pure BASH programming language and I found myself re-inventing the wheel ...in BASH! So, since there are hundreds of useful and optimized bioinformatics tools, why create something like BioBash?  I can think of at least to good answers for that: 
 
 1. Not everything has been already done in computational biology, and there is still room for some improvement. 
 2. We can take advantage of a whole universe of computational biology tools  and make them even more accesible in a common bioinformatics environment: BASH. In this regard, BioBASH is build on top of a set of ["Core Principles"](https://github.com/ampinzonv/BB2/wiki/BioBASH-core-principles) that drive its development. 
@@ -30,14 +28,14 @@ In practice BioBASH is first intended to be used for end users (researchers, stu
 
 1. A consistent command line interface (CLI).
 2. A super simple installation procedure.
-3. Ready to use BioBASH programs targeted for common Bioinformatics tasks.
+3. Ready to use BioBASH programs targeted for useful and common Bioinformatics tasks.
 5. A detailed documentation.
-6. A support for most common UNIX-Like operating Systems (including OSX).
+6. Support for most common UNIX-Like operating Systems (including OSX).
 
 On the other hand, BioBASH can also be seen as a Computational Biology library (somehow "similar" to BioPython or BioPERL) that provides modules of functions that can be used for the development of new BioBASH programs (scripts).  Actually this library was first developed as a way to provide the end-user BioBASH programs (for more information refer to [BioBASH official documentation](https://github.com/ampinzonv/BB2/wiki)). 
  
 ### BioBASH is a new kid on the block 
-Although BioBASH is perhaps the most complete Bash library for Bioinformatics, this is not really a new idea in the community, several other projects under the same name has been started (and abandoned) with the same name, and some of the ideas and even part of the code of these projects was used in the [first version of this library](https://github.com/gibbslab/biobash) that we developed about 3 years ago. Nevertheless, to our knowledge amongst all those biobash projects,  the only worth mentioning is [Simon Frost's](https://github.com/sdwfrost/biobash) Biobash, really nice scripts although it was poorly documented, not structured as a useful library but more like a group of independent scripts, and was abandoned at least 5 years ago.
+Although BioBASH is perhaps the most complete Bash library for Bioinformatics, this is not really a new idea in the community, several other projects under the same name has been started (and abandoned) with the same name, as we also did with our [first version of this library](https://github.com/gibbslab/biobash) that we developed about 3 years ago. Thus, to our knowledge amongst all those biobash projects,  the only worth mentioning is [Simon Frost's](https://github.com/sdwfrost/biobash) Biobash, really nice scripts although it was poorly documented, not structured as a useful library but more like a group of independent scripts, and was also abandoned at least 5 years ago.
 
 
 ## Quick notes about BioBash development
