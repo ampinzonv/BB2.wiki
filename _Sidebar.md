@@ -6,8 +6,10 @@
 
 
 ### DEVS DOCUMENTATION
-* [Reserved Flags](https://github.com/ampinzonv/BB2/wiki/Reserved-flags)
 * [Core Principles](https://github.com/ampinzonv/BB2/wiki/BioBASH-core-principles)
+* [Reserved Flags](https://github.com/ampinzonv/BB2/wiki/Reserved-flags)
+* [Handling arguments and flags](https://github.com/ampinzonv/BB2/wiki/Handling-arguments-and-flags)
+
 
 ### BB DEVELOPMENT BLOG
 * [Blog home](https://github.com/ampinzonv/BB2/wiki/blog::home)
