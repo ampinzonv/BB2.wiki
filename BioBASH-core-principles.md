@@ -13,11 +13,13 @@ So this is perhaps one of the most important core principle of BioBASH developme
 Nevertheless a "zero" dependency policy is sometimes hard to achieve, and that is why BioBASH have some pre-requisites that one expect are already fulfilled by any [POSIX compliant OS](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems) that provides a BASH binary plus (at least) the following:
 
 * [GNU coreutils](https://www.gnu.org/software/coreutils/).
-* [Grep](https://www.gnu.org/software/grep/
-* [AWK](https://www.gnu.org/software/gawk/ 
+* [Grep](https://www.gnu.org/software/grep/)
+* [AWK](https://www.gnu.org/software/gawk/)
 * [bc](https://www.gnu.org/software/bc/)
 * [sed](https://www.gnu.org/software/sed/
 * [gzip]([gzip](https://www.gnu.org/software/gzip/)
+
+In general all utilities defined by [The Single UNIX Specification](https://en.wikipedia.org/wiki/Single_UNIX_Specification), specifically the [XCU part](https://pubs.opengroup.org/onlinepubs/009695399/utilities/contents.html).
 
 ## Linux/OSX enabled
 All BioBASH functions/scripts (should)work on any standard [POSIX compliant OS](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems). So in this regard BioBASH is always tested on (Ubuntu) Linux and (Monterrey) OSX. We are aware that these two OSes do not represent the huge UNIX-like diversity of OSes, but in a small team like ours this is the best we can do for now. 
