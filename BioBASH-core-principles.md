@@ -3,11 +3,11 @@ One of the main aims of BioBASH development is to have a consistent interface fo
 ##  Self-contained
 BioBASH is not intended to re-invent the wheel or to "compete" with well stablished bioinformatics libraries such as BioPython, BioPerl or BioJava. Just the opposite, the whole idea of BioBASH is to make use of already well stablished computational biology software/libraries and provide a standard interface for all of them. 
 
-Although we think this is a cool approach this can derive in a bigger problem with software dependencies. Since, literally, the whole computational biology software could be in our hands, this could bring a HUGE problem with BioBASH dependencies and the end user could face **a hell of "required software (dependency)" to run BioBASH*.
+Although we think this is a cool approach this can derive in a bigger problem with software dependencies. Since, literally, the whole computational biology software could be in our hands, this could bring a HUGE problem with BioBASH dependencies and the end user could face **a hell of "required software (dependency)" to run BioBASH**.
 
-So this is perhaps one of the most important core principle of BioBASH development and it is that **NOT EXTRA SOFTWARE SHOULD BE REQUIRED TO RUN BIOBASH**, and this means the following. 
+So this is perhaps one of the most important core principle of BioBASH development: **_NOT EXTRA SOFTWARE SHOULD BE REQUIRED TO RUN BIOBASH_**, and this means the following:  _**All external tools and software used by BioBASH must come pre-packaged with the BioBASH installation itself** and not extra requirement has to be asked to final user_. 
 
-**All external tools and software used by BioBASH must come pre-packaged with the BioBASH installation itself** and not extra requirement has to be asked to final user. This principle led us to avoid the use of EMBOSS as part of BioBASH although we really, really ...really wanted to. In that regard, we had to take advantage of other tools (such as Seqkit) to achieve some of the functionality provided by EMBOSS.
+This principle, for instance,  led us to avoid the use of EMBOSS as part of BioBASH although we really, really ...really wanted to. In that regard, we had to take advantage of other tools (such as Seqkit) to achieve some of the functionality provided by EMBOSS.
 
 ### Just "core" UNIX tools required
 Nevertheless a "zero" dependency policy is sometimes hard to achieve, and that is why BioBASH have some pre-requisites that one expect are already fulfilled by any [POSIX compliant OS](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems) that provides a ( very important) BASH binary, plus (at least) the following:
