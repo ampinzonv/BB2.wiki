@@ -3,14 +3,17 @@
 # Official repository of the BioBash (BB) project.
 
 ## About BioBash
-This project is aimed to develope a Bioinformatics library for common tasks in the field of Computational Biology (mainly Bioinformatics) using the BASH language.
-It is leaded by [Andrés M. Pinzón](https://www.researchgate.net/profile/Andres-Pinzon-13/research) , full time professor at [Bioinformatics and Systems Biology Laboratory](https://gibbslab.github.io/) , [Institute for Genetics](https://genetica.unal.edu.co/)  - [National University of Colombia](http://unal.edu.co/)  in south America. 
+This project is aimed to develop a Bioinformatics library for common tasks in the field of Computational Biology using the [BASH](https://www.gnu.org/software/bash/) programming language. It is led by [Andrés M. Pinzón](https://www.researchgate.net/profile/Andres-Pinzon-13/research) , full time professor at [Bioinformatics and Systems Biology Laboratory](https://gibbslab.github.io/) , [Institute for Genetics](https://genetica.unal.edu.co/)  - [National University of Colombia](http://unal.edu.co/)  in south America, and started as part of his 2022-2023 sabbatical leave. 
 
 ## Why BioBash?
 Basically [this library has been around for several years in our laboratory](https://github.com/gibbslab/biobash), as a bunch of routines programmed for common bioinformatics tasks such as dealing with FASTA headers and FQ files, as well as with manipulation of lists of genes etc.
 
-After years of using this BioBash two things became clear. **First** it was really, really useful and **second**, I found myself re-inventing the wheel  (in BASH!).
-Since there are hundreds of useful and optimized bioinformatics tools, why create something like BioBash? Well there are two answers: **First**, not everything has been already done in Bioinformatics, and there is room for a couple of things. **Second**, I found myself , students and  colleagues adapting to the way different tools manipulate files or how different tools manage and define inputs and outputs, so there was a learning curve in every single tool.
+After years of using this first version of BioBash it was clear that it was really, really useful for our common tasks but at the same time it was lacking on features and scope. Moreover, it was based on pure BASH programming language and I found myself re-inventing the wheel ...in BASH!
+
+So, since there are hundreds of useful and optimized bioinformatics tools, why create something like BioBash?  at least to good answers for that: 
+
+1. Not everything has been already done in computational biology, and there is still room for some improvement. 
+2. We can take advantage of a whole universe of computational biology tools  and make them even more accesible in a common bioinformatics environment: BASH. In this regard, BioBASH is build on top of a set of ["Core Principles"](https://github.com/ampinzonv/BB2/wiki/BioBASH-core-principles) that drive its development. 
 
 ## A matter of consistency and efficiency
 So one of the main aims of BioBash is to have a consistent interface for common analysis in the field, without re-inventing the wheel (it is re-using as much code as possible and interfacing already existent tools) and in a common ambient for Computational Biologists (e.i. BASH). 
@@ -33,10 +36,9 @@ In practice BioBASH is first intended to be used for end users (researchers, stu
 
 On the other hand, BioBASH can also be seen as a Computational Biology library (somehow "similar" to BioPython or BioPERL) that provides modules of functions that can be used for the development of new BioBASH programs (scripts).  Actually this library was first developed as a way to provide the end-user BioBASH programs (for more information refer to [BioBASH official documentation](https://github.com/ampinzonv/BB2/wiki)). 
  
-### New kid on the block 
+### BioBASH is a new kid on the block 
 Although BioBASH is perhaps the most complete Bash library for Bioinformatics, this is not really a new idea in the community, several other projects under the same name has been started (and abandoned) with the same name, and some of the ideas and even part of the code of these projects was used in the [first version of this library](https://github.com/gibbslab/biobash) that we developed about 3 years ago. Nevertheless, to our knowledge amongst all those biobash projects,  the only worth mentioning is [Simon Frost's](https://github.com/sdwfrost/biobash) Biobash, really nice scripts although it was poorly documented, not structured as a useful library but more like a group of independent scripts, and was abandoned at least 5 years ago.
 
-Nevertheless, since the whole idea of BioBASH as a pure Bash scripts for Bioinformatics was switched to a BASH interface for several bioinformatics tools published as functions or as a set of scripts for solving several bioinformatics tools, it is hard to find pieces of code from other projects hereby and if so, clarifications are made in documentation for each BB function and/or script that uses them.
 
 ## Quick notes about BioBash development
 BB is supported for  other third party libraries  and coding standards worth mentioning.
