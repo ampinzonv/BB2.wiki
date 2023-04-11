@@ -1,5 +1,18 @@
 One of the main aims of BioBASH development is to have a consistent interface for all scripts/functions, so apart from the use of [Reserved Flags](https://github.com/ampinzonv/BB2/wiki/Reserved-flags)  for all interfaces, the following are some "core" principles that should be taken into account when developing a BioBASH function/script.
 
+##  Self-contained
+BioBASH is not intended to re-invent the wheel or to "compete" with well stablished bioinformatics libraries such as BioPython, BioPerl or BioJava. Just the opposite, the whole idea of BioBASH is to make use of already well stablished computational biology software/libraries and provide a standard interface for all of them. 
+
+Although we think this is a cool approach this can derive in a bigger problem with software dependencies. Since, literally, the whole computational biology software could be in our hands, this could bring a HUGE problem with BioBASH dependencies and the end user could face **a hell of "required software (dependency)" to run BioBASH*.
+
+So this is perhaps one of the most important core principle of BioBASH development and it is that **NOT EXTRA SOFTWARE SHOULD BE REQUIRED TO RUN BIOBASH**, and this means the following. 
+
+**All external tools and software used by BioBASH must come pre-packaged with the BioBASH installation itself** and not extra requirement has to be asked to final user. This principle led us to avoid the use of EMBOSS as part of BioBASH although we really, really ...really wanted to. In that regard, we had to take advantage of other tools (such as Seqkit) to achieve some of the functionality provided by EMBOSS.
+
+## Linux/OSX enabled
+All BioBASH functions/scripts (should)work on any standard [POSIX compliant OS](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems). So in this regard BioBASH is always tested on (Ubuntu) Linux and (Monterrey) OSX. We are aware that these two OSes do not represent the huge UNIX-like diversity of OSes, but in a small team like ours this is the best we can do for now. 
+
+
 ##  Automatic processing of multiple/single FASTA file. 
 If a script is able to process a single FASTA file it  also is able to process a multiple FASTA file without explicitly
 defining so. In other words, a user should be able to input/stream a multiple or single fasta file and obtain results accordingly.
@@ -11,14 +24,7 @@ to be used in isolation or as part of a pipe.
 ##  Output to STDOUT or a File
 By default all BioBASH functions/scripts  output to STDOUT (the screen actually). But always the -o/--output option, [as defined in Reserved Flags](https://github.com/ampinzonv/BB2/wiki/Reserved-flags), should be able for outputting to a user defined destination.
 
-##  Self-contained
-BioBASH is not intended to re-invent the wheel or to "compete" with well stablished bioinformatics libraries such as BioPython, BioPerl or BioJava. Just the opposite, the whole idea of BioBASH is to make use of already well stablished computational biology software/libraries and provide a standard interface for all of them. 
 
-Although we think this is a cool approach this can derive in a bigger problem with software dependencies. Since, literally, the whole computational biology software could be in our hands, this could bring a HUGE problem with BioBASH dependencies and the end user could face **a hell of "required software (dependency)" to run BioBASH*.
-
-So this is perhaps one of the most important core principle of BioBASH development and it is that **NOT EXTRA SOFTWARE SHOULD BE REQUIRED TO RUN BIOBASH**, and this means the following. 
-
-**All external tools and software used by BioBASH must come pre-packaged with the BioBASH installation itself** and not extra requirement has to be asked to final user. This principle led us to avoid the use of EMBOSS as part of BioBASH although we really, really ...really wanted to. In that regard, we had to take advantage of other tools (such as Seqkit) to achieve some of the functionality provided by EMBOSS.
 
 
 
