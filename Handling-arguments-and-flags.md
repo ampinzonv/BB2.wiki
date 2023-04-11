@@ -1,7 +1,9 @@
 A common practice in BASH scripting is to use OPTARGS or OPTARG for handling flags or key/value pairs in scripts.
 BioBASH uses a wonderful library developed by [Tasos Papastylianou](https://tpapastylianou.com) called [process_optargs](https://git.sr.ht/~tpapastylianou/process_optargs/) that pretty much takes care of all the mess that is to define short/long flags and validate inputs using regular OPTARG or OPTARGS.
 The way we use this library in BioBASH is straight forward from the examples provided by process_optargs, with one difference.
-So, this is a example of use taken from [process_optargs main page](https://git.sr.ht/~tpapastylianou/process_optargs/): 
+
+
+This is a example of use taken from [process_optargs main page](https://git.sr.ht/~tpapastylianou/process_optargs/): 
 
 ``` bash
 source /path/to/process_optargs
