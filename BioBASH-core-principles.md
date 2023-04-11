@@ -16,7 +16,7 @@ Nevertheless a "zero" dependency policy is sometimes hard to achieve, and that i
 * [Grep](https://www.gnu.org/software/grep/)
 * [AWK](https://www.gnu.org/software/gawk/)
 * [bc](https://www.gnu.org/software/bc/)
-* [sed](https://www.gnu.org/software/sed/
+* [sed](https://www.gnu.org/software/sed/)
 * [gzip]([gzip](https://www.gnu.org/software/gzip/)
 
 In general all utilities defined by [The Single UNIX Specification](https://en.wikipedia.org/wiki/Single_UNIX_Specification), specifically the [XCU part](https://pubs.opengroup.org/onlinepubs/009695399/utilities/contents.html).
