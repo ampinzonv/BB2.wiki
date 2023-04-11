@@ -11,3 +11,10 @@ to be used in isolation or as part of a pipe.
 ##  Output to STDOUT or a File
 By default all BioBASH functions/scripts  output to STDOUT (the screen actually). But always the -o/--output option, [as defined in Reserved Flags](https://github.com/ampinzonv/BB2/wiki/Reserved-flags), should be able for outputting to a user defined destination.
 
+##  Self-contained
+BioBASH is not intended to re-invent the wheel or to "compete" with well stablished bioinformatics libraries such as BioPython, BioPerl or BioJava. Just the opposite, the whole idea of BioBASH is to make use of already well stablished computational biology software/libraries and provide a standard interface for all of them. 
+
+Although we think this is a cool approach this can derive in a bigger problem with software dependencies. Since, literally, the whole computational biology software could be in our hands, this could bring a HUGE problem with BioBASH dependencies and the end user could face a hell of "required software (dependency)" to run BioBASH, this is perhaps one of the more important core principle of BioBASH development and it is that NOT EXTRA SOFTWARE SHOULD BE REQUIRED TO RUN BIOBASH, and this means the following.
+
+
+
