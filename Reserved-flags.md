@@ -7,7 +7,7 @@ In order to keep consistency through all BioBASH functions and calls, the follow
 So **the advice is always adjust this setting according to your real needs**.
 
 
-## What happens when using a pipe?
+## What happens when data comes from a pipe (STDIN)?
 Since BioBASH is very strict on defining the `-i/--input` on any script, it is fair to ask what happens if the input comes from the STDIN and not from a file.  A typical case could be:
 
 `cat sequence.fastq | fastq_to_fasta`
