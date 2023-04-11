@@ -1,4 +1,4 @@
-One of the main aims of BioBASH development is to have a consistent interface for all scripts/functions, so apart from the use of [Reserved Flags](https://github.com/ampinzonv/BB2/wiki/Reserved-flags)  for all interfaces, the following are other "core" principles that should be taken into account.
+One of the main aims of BioBASH development is to have a consistent interface for all scripts/functions, so apart from the use of [Reserved Flags](https://github.com/ampinzonv/BB2/wiki/Reserved-flags)  for all interfaces, the following are some "core" principles that should be taken into account when developing a BioBASH function/script.
 
 ##  Automatic processing of multiple/single FASTA file. 
 If a script is able to process a single FASTA file it should also be able to process a multiple FASTA file without explicitly
