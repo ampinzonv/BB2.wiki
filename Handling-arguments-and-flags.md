@@ -88,8 +88,8 @@ source $BIOBASH_LIB/process_optargs.sh;
             exit  1
         fi
     else
-        #$pipe == 0
+
         file=$(io::get_data_stream)
-        
+       
     fi
 ```
