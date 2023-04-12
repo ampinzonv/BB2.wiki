@@ -39,7 +39,7 @@ defining so. In other words, a user should be able to input/stream a multiple or
 
 ##  Receive data from STDIN
 All functions/scripts in BioBASH support data entry from a file or STDIN (as in Unix Pipes), this will allow any function/script
-to be used in isolation or as part of a pipe.
+to be used in isolation or as part of a pipe. Please check [how BioBASH handles arguments and flags for more information](https://github.com/ampinzonv/BB2/wiki/Handling-arguments-and-flags).
 
 ##  Output to STDOUT or a File
 By default all BioBASH functions/scripts  output to STDOUT (the screen actually). But always the -o/--output option, [as defined in Reserved Flags](https://github.com/ampinzonv/BB2/wiki/Reserved-flags), should be able for outputting to a user defined destination.
