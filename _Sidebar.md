@@ -6,7 +6,7 @@
 
 
 ### DEVELOPER DOCUMENTATION
-* [Core Principles](https://github.com/ampinzonv/BB2/wiki/BioBASH-core-principles)
+* [BioBASH Core Principles](https://github.com/ampinzonv/BB2/wiki/BioBASH-core-principles)
 * [Reserved Flags](https://github.com/ampinzonv/BB2/wiki/Reserved-flags)
 * [Handling arguments and flags](https://github.com/ampinzonv/BB2/wiki/Handling-arguments-and-flags)
 
