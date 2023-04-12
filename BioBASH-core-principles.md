@@ -1,4 +1,4 @@
-One of the main aims of BioBASH development is to have a consistent interface for all scripts/functions, so apart from the use of [Reserved Flags](https://github.com/ampinzonv/BB2/wiki/Reserved-flags)  for all interfaces, the following are some "core" principles that should be taken into account when developing a BioBASH function/script.
+One of the main aims of BioBASH development is to provide a consistent interface for all scripts/functions making BioBASH very easy to work with, so apart from the use of [Reserved Flags](https://github.com/ampinzonv/BB2/wiki/Reserved-flags)  for all interfaces, the following are some "core" principles that should be taken into account when developing a BioBASH function/script.
 
 ##  Self-contained
 BioBASH is not intended to re-invent the wheel or to "compete" with well stablished bioinformatics libraries such as BioPython, BioPerl or BioJava. Just the opposite, the whole idea of BioBASH is to make use of already well stablished computational biology software/libraries and provide a standard interface for all of them. 
