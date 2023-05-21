@@ -34,7 +34,7 @@ the markdown files, previously created go.
 
 The following command builds a static site (called "site" by default):
 
-We use MKDOCS to achieve this:
+We use [mkdocs](https://www.mkdocs.org/) to achieve this:
 ``` bash
 mkdocs build
 ```
