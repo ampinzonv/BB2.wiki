@@ -28,7 +28,7 @@ The computational biology world of software is full of those examples.  BioBASH 
 But naming goes beyond that. The whole idea is that naming should be also "task oriented" not "tool oriented". A common example is the use of BLAST (NCBI-BLAST actually) to perform local sequence alignment. Although naming a function like `blast_two_Sequences`  is tempting, BioBASH prefers to make reference to the task not the tool. So our naming in this case should be something like: `find_shared_sequence_regions` or `do_local_alignment`.
 
 ## Linux/OSX enabled
-All BioBASH functions/scripts (should)work on any standard [POSIX compliant OS](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems). So in this regard BioBASH is always tested on (Ubuntu) Linux and (Monterrey) OSX. We are aware that these two OSes do not represent the huge UNIX-like diversity of OSes, but in a small team like ours this is the best we can do for now. 
+All BioBASH functions/scripts (should)work on any standard [POSIX compliant OS](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems). So in this regard BioBASH is always tested on (Ubuntu) Linux and (Monterrey, Catalina) OSX. We are aware that these two OSes do not represent the huge UNIX-like diversity of OSes, but in a small team like ours this is the best we can do for now. 
 
 I am always curious if "does BioBASH run in [Microsoft Windows Linux Subsystem](https://learn.microsoft.com/en-us/windows/wsl/install)"? That is a cool thing to check out.
 
