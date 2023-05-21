@@ -9,6 +9,7 @@
 * [BioBASH Core Principles](https://github.com/ampinzonv/BB2/wiki/BioBASH-core-principles)
 * [Reserved Flags](https://github.com/ampinzonv/BB2/wiki/Reserved-flags)
 * [Handling arguments and flags](https://github.com/ampinzonv/BB2/wiki/Handling-arguments-and-flags)
+* [Create and publish BioBash API documentation](https://github.com/ampinzonv/BB2/wiki/Creating-and-publishing-BioBash-API-documentation)
 
 
 ### BB DEVELOPMENT BLOG
