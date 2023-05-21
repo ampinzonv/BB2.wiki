@@ -12,5 +12,36 @@ sudo make install
 ```
 
 ## Creating BioBash documentation in markdown format
-Main BioBash libraries are in the `biobashroot/lib/Bio` directory.
-The script makedocs.sh is the... 
+Using shdoc:
+
+``` bash
+shdoc < BBfile.sh > BBfile.md
+```
+
+## Creating documentation site directory structure
+This is something that usually is needed to be done just once, it is to create the directory
+structure to hold the documentation.
+
+We use MKDOCS to achieve this:
+``` bash
+mkdocs new builddocs
+```
+That creates the structure that contains a **mkdocs.yml** file and a **Doc** directory, where all
+the markdown files, previously created go.
+
+## Build the documentation and a static site for publishing
+
+The following command builds a static site (called "site" by default):
+
+We use MKDOCS to achieve this:
+``` bash
+mkdocs build
+```
+That command takes all *.md files in `Docs` directory and creates the `site` directory that is the one
+we finally publish online.
+
+
+## This is a automatic process in BioBash
+
+The `builddocs` directory in repository contains a script call: `makedocs.sh` which take cares of all this steps.
+
