@@ -10,14 +10,6 @@ git clone --recursive https://github.com/reconquest/shdoc
 cd shdoc
 sudo make install
 ```
-
-## Creating BioBash documentation in markdown format
-Using shdoc:
-
-``` bash
-shdoc < BBfile.sh > BBfile.md
-```
-
 ## Creating documentation site directory structure
 This is something that usually is needed to be done just once, it is to create the directory
 structure to hold the documentation.
@@ -29,6 +21,16 @@ mkdocs new builddocs
 That creates the structure that contains a **mkdocs.yml** file and a **Doc** directory, where all
 the markdown files, previously created go.
 (We manually modified this mkdocs.yml. file to reflect BioBash documentation structure).
+
+## Creating BioBash documentation in markdown format
+Using shdoc:
+
+``` bash
+shdoc < BBfile.sh > BBfile.md
+```
+All *.md files created in this step are then moved to `builddocs/docs` directory.
+
+
 
 ## Build the documentation and a static site for publishing
 
