@@ -3,10 +3,13 @@ First, it is important to remember that the documentation in markdown format is 
 
 ## Installing shdoc
 shdoc requires gawk to function. So make sure gawk is installed in your OS.
+Then the following command should install shdoc in your system:
 
-`git clone --recursive https://github.com/reconquest/shdoc
+`bash
+git clone --recursive https://github.com/reconquest/shdoc
 cd shdoc
-sudo make install`
+sudo make install
+`
 
 ## Creating BioBash documentation in markdown format
 Main BioBash libraries are in the `biobashroot/lib/Bio` directory.
