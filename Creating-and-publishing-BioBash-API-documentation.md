@@ -28,6 +28,7 @@ mkdocs new builddocs
 ```
 That creates the structure that contains a **mkdocs.yml** file and a **Doc** directory, where all
 the markdown files, previously created go.
+(We manually modified this mkdocs.yml. file to reflect BioBash documentation structure).
 
 ## Build the documentation and a static site for publishing
 
@@ -43,5 +44,5 @@ we finally publish online.
 
 ## This is a automatic process in BioBash
 
-The `builddocs` directory in repository contains a script call: `makedocs.sh` which take cares of all this steps.
+The `builddocs` directory in the repository contains a script called: `makedocs.sh` which take cares of all this steps.
 
