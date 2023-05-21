@@ -22,7 +22,7 @@ shdoc < BBfile.sh > BBfile.md
 This is something that usually is needed to be done just once, it is to create the directory
 structure to hold the documentation.
 
-We use MKDOCS to achieve this:
+We use [mkdocs](https://www.mkdocs.org/) to achieve this:
 ``` bash
 mkdocs new builddocs
 ```
