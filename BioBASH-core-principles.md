@@ -30,7 +30,7 @@ But naming goes beyond that. The whole idea is that naming should be also "task 
 ## Linux/OSX enabled
 All BioBASH functions/scripts (should)work on any standard [POSIX compliant OS](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems). So in this regard BioBASH is always tested on (Ubuntu) Linux and (Monterrey, Catalina) OSX. We are aware that these two OSes do not represent the huge UNIX-like diversity of OSes, but in a small team like ours this is the best we can do for now. 
 
-I am always curious if "does BioBASH run in [Microsoft Windows Linux Subsystem](https://learn.microsoft.com/en-us/windows/wsl/install)"? That is a cool thing to check out.
+I am always curious if "does BioBASH would run in [Microsoft Windows Linux Subsystem](https://learn.microsoft.com/en-us/windows/wsl/install)"? That is a cool thing to check out.
 
 
 ##  Automatic processing of multiple/single FASTA file. 
