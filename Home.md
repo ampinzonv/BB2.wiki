@@ -1,6 +1,6 @@
 ![](https://github.com/ampinzonv/BB2/blob/main/web/biobash_logo.png?raw=true) 
 
-# Official repository of the BioBash (BB) project.
+# Official Documentation of the BioBash (BB) project.
 
 ## About BioBash
 This project is aimed to develop a Bioinformatics library for common tasks in the field of Computational Biology using the [BASH](https://www.gnu.org/software/bash/) programming language. It is led by [Andrés M. Pinzón](https://www.researchgate.net/profile/Andres-Pinzon-13/research) , full time professor at [Bioinformatics and Systems Biology Laboratory](https://gibbslab.github.io/) , [Institute for Genetics](https://genetica.unal.edu.co/)  - [National University of Colombia](http://unal.edu.co/)  in south America, and started as part of his 2022-2023 sabbatical leave. 
