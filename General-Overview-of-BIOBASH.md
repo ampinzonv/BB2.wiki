@@ -16,5 +16,5 @@ This is THE BioBash library itself. It contains the following modules to handle 
 9. Lists management
 10. Format
 
-## exec
+## Exec
 Are a set of BioBash-based functional routines to be used right away when installing BioBash. 
