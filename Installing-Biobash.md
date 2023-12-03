@@ -10,8 +10,17 @@ So go ahead.
 
 ## Downloading the pre-packed release
 This is the recommended option for users that want to install BioBASH for general analysis.
-1) Get the latest release in [.tar.gz](https://github.com/ampinzonv/BB2/archive/refs/tags/v0.2.1.tar.gz)  or [.zip](https://github.com/ampinzonv/BB2/archive/refs/tags/v0.2.1.zip) format.
+1) Get the [latest release](https://github.com/ampinzonv/BB2/releases/latest) in [.tar.gz] or [.zip] format.
 2) Uncompress accordingly:
 
-`tar -xvf v0.2.1.tar.gz`
-`unzip  v0.2.1.zip`
+`tar -xvf vX.Y.Z.tar.gz`
+
+`unzip  vX.Y.Z.zip`
+
+3) Move into the unzipped folder (BB2-X.Y.Z) and run the **installbiobash** script:
+
+`./installbiobash` For installation as user or
+
+`sudo ./installbiobash` for system wide installation as super user.
+
+Follow the on-screen directions for instalaltion.
