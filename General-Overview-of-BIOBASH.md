@@ -13,7 +13,7 @@ This is THE BioBash library itself. It contains the following modules to handle 
 6. Indexing
 7. Sequence manipulation
 8. Variants handling
-9. Lists management
+9. Lists management10. Format
 
 ## Scripts
 Are a set of BioBash-based functional routines to be used right away when installing BioBash. 
