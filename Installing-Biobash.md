@@ -1,4 +1,3 @@
-# Installing BioBASH
 
 This is silly, but before installing BioBASH you need to download it to your computer.
 There are two ways of downloading BioBASH. The first one is by cloning the repository. The second one is downloading the pre-packed source code.
