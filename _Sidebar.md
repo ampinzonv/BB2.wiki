@@ -1,7 +1,7 @@
 ### USER DOCUMENTATION
 * [BioBash Wiki Home](https://github.com/ampinzonv/BB2/wiki)
 * [General Overview of BB](https://github.com/ampinzonv/BB2/wiki/General-Overview-of-BIOBASH)
-* Installing Biobash
+* [Installing Biobash](https://github.com/ampinzonv/BB2/wiki/Installing-Biobash)
 * Running BioBash
 
 
