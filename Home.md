@@ -30,12 +30,12 @@ In practice BioBASH is first intended to be used for end users (researchers, stu
 2. A super simple installation procedure.
 3. Ready to use BioBASH programs targeted for useful and common Bioinformatics tasks.
 5. A detailed documentation.
-6. Support for most common UNIX-Like operating Systems (including OSX).
+6. Support for most common UNIX-Like operating Systems (sadly we stopped OSX support since 0.2.1 version).
 
 On the other hand, BioBASH can also be seen as a Computational Biology library (somehow "similar" to BioPython or BioPERL) that provides modules of functions that can be used for the development of new BioBASH programs (scripts).  Actually this library was first developed as a way to provide the end-user BioBASH programs (for more information refer to [BioBASH official documentation](https://github.com/ampinzonv/BB2/wiki)). 
  
-### BioBASH is a new kid on the block 
-Although BioBASH is perhaps the most complete Bash library for Bioinformatics, this is not really a new idea in the community, several other projects under the same name has been started (and abandoned) with the same name, as we also did with our [first version of this library](https://github.com/gibbslab/biobash) that we developed about 3 years ago. Thus, to our knowledge amongst all those biobash projects,  the only worth mentioning is [Simon Frost's](https://github.com/sdwfrost/biobash) Biobash, really nice scripts although it was poorly documented, not structured as a useful library but more like a group of independent scripts, and was also abandoned at least 5 years ago.
+### BioBASH is not really a new kid on the block 
+Although BioBASH is perhaps the most complete Bash library for Bioinformatics, this is not really a new idea in the community, several other projects under the same name has been started (and abandoned) with the same name, as we also did with our [first version of this library](https://github.com/gibbslab/biobash) that we started developing around 2019. Thus, to our knowledge amongst all those biobash projects,  the only worth mentioning is [Simon Frost's](https://github.com/sdwfrost/biobash) Biobash, really nice scripts although it was poorly documented, not structured as a useful library but more like a group of independent scripts, and was also abandoned around 2018.
 
 
 ## Quick notes about BioBash development
@@ -58,7 +58,7 @@ The standards followed by BB are the [Shell Style Guide](https://google.github.i
 Code documentation is automatically generated with another amazing library called [shdoc](https://github.com/reconquest/shdoc).
 
 ### Side note
-In case this can be interesting to anyone, this project has been developed both under OSX and Linux machines (depending if I am at home or at work) using VSCode as code editor, supported by the following plug-ins:
+In case this can be interesting to anyone, this project has been developed both under OSX (using Parallels and Lubuntu 24) and Linux machines (depending if I am at home or at work) using VSCode as code editor, supported by the following plug-ins:
 
 * Bash IDE
 * Bats
