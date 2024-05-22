@@ -1,5 +1,7 @@
 BioBash has evolved since its new conception early on 2022. Under the re-implementations BioBash consists not only  of the "Core" library (Bio) but also of a helper library (bb_utility).
 
+![](https://github.com/ampinzonv/BB2/blob/main/web/bb_small.png)
+
 ## bb_utility
 This library is a stripped "fork" from [Bash Utility](https://github.com/labbots/bash-utility) that has been updated here and there to better reflect BioBash specific needs. All credits for this library is granted to [Labbots](https://github.com/labbots) though.
 
