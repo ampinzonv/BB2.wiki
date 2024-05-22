@@ -2,7 +2,7 @@
 
 ![](https://github.com/ampinzonv/BB2/blob/main/web/bb_small.png)
 
-BioBASH is a layer of code on top of several bioinformatics tools. Most of this tools have benn developed by third parties, some others are developed by us. The image above depicts the general architecture of BB.
+BioBASH is a layer of code on top of several bioinformatics tools. Most of this tools have been developed by third parties, some others are developed by us. The image above depicts the general architecture of BB.
 From bottom to top, we have the Operating System, which in theory could be any UNIX-like OS, that supports BASH, but in reality this is not a straight forward equation and not all UNIX-Like OS even under the exact version of BASH behave the same and this is why since v0.2.1 we only support POSIX Linux versions (which are pretty much the vast majority of Linux "flavors") and stopped supporting OSX.
 
 ## TPT Layer
