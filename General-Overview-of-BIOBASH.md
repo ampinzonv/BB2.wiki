@@ -23,6 +23,8 @@ Although the core of BioBASH development is located in the BB Library/API layer,
 This library is a stripped "fork" from [Bash Utility](https://github.com/labbots/bash-utility) that has been updated here and there to better reflect BioBash specific needs. All credits for this library is granted to [Labbots](https://github.com/labbots) though.
 
 ### SHML
-[SHML](https://github.com/odb/shml)is a library used for formatting outputs. It can be considered as a "CSS" for BASH. 
+[SHML](https://github.com/odb/shml)is a library we use in BB mainly for formatting the outputs. It provides a easy way to deal with coloring and text style among other things. Somehow it can be considered as a "CSS" for BASH.
+
 ### Process Optargs
+[Process Optargs](https://sr.ht/~tpapastylianou/process_optargs/) handles all the necessary tasks related to command line options, such as validating types, evaluating if certain variable requires an option and so on. 
 
