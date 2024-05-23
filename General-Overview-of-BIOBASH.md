@@ -28,3 +28,6 @@ This library is a stripped "fork" from [Bash Utility](https://github.com/labbots
 ### Process Optargs
 [Process Optargs](https://sr.ht/~tpapastylianou/process_optargs/) handles all the necessary tasks related to command line options, such as validating types, evaluating if certain variable requires an option and so on. 
 
+## BB Application Layer
+This layer comprises all the "executables"/scripts that operate real tasks in the "real" world. When performing an BB installation, this scripts are installed in the final user system and are the scripts, that based in all the other layers, are finally usable and perform tasks over the user data.
+
