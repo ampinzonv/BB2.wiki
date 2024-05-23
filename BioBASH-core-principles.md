@@ -30,8 +30,8 @@ Is there anything more obscure that a function/script called: "seq" or "convert"
 The computational biology world of software is full of those examples.  BioBASH avoids that situation assuring that any script/function  has a meaningful naming, not matter how long the name is, once it fully describes what the function/script does. That is why in BioBASH the naming is so important and usually long, we will always prefer names like: `get_info_from_fasta_sequence` than `get_info` or `extract_subset_from_list` than `get_list`. Moreover we encourage developers to use more meaningful verbs apart from "get", like "substract", "extract" or "display".
 
 
-## Linux/OSX enabled
-All BioBASH functions/scripts (should)work on any standard [POSIX compliant OS](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems). So in this regard BioBASH is always tested on (Ubuntu) Linux and (Monterrey, Catalina) OSX. We are aware that these two OSes do not represent the huge UNIX-like diversity of OSes, but in a small team like ours this is the best we can do for now. 
+## Linux enabled
+All BioBASH functions/scripts (should)work on any standard [POSIX compliant OS](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems). So in this regard BioBASH is always tested on (Ubuntu) Linux and at least a Debian recent distribution. We are aware that these two OSes do not represent the huge UNIX-like diversity of OSes, but in a small team like ours this is the best we can do for now. 
 
 I am always curious if BioBASH would run in [Microsoft Windows Linux Subsystem](https://learn.microsoft.com/en-us/windows/wsl/install)? That is a cool thing to check out.
 
